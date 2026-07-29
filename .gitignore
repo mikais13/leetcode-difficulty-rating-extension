@@ -45,3 +45,8 @@ Thumbs.db
 # Editor files #
 ################
 .vscode
+
+# Xcode #
+#########
+xcuserdata/
+*.xcuserstate

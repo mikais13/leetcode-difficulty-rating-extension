@@ -1,0 +1,629 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B3BBC119301A1C1F0017E650 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3BBC118301A1C1F0017E650 /* AppDelegate.swift */; };
+		B3BBC11D301A1C1F0017E650 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC11B301A1C1F0017E650 /* Main.html */; };
+		B3BBC11F301A1C1F0017E650 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC11E301A1C1F0017E650 /* Icon.png */; };
+		B3BBC121301A1C1F0017E650 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC120301A1C1F0017E650 /* Style.css */; };
+		B3BBC123301A1C1F0017E650 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC122301A1C1F0017E650 /* Script.js */; };
+		B3BBC125301A1C1F0017E650 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3BBC124301A1C1F0017E650 /* ViewController.swift */; };
+		B3BBC128301A1C1F0017E650 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC126301A1C1F0017E650 /* Main.storyboard */; };
+		B3BBC12A301A1C1F0017E650 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC129301A1C1F0017E650 /* Assets.xcassets */; };
+		B3BBC131301A1C200017E650 /* Leetcode Difficulty Rating Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B3BBC130301A1C200017E650 /* Leetcode Difficulty Rating Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B3BBC136301A1C200017E650 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3BBC135301A1C200017E650 /* SafariWebExtensionHandler.swift */; };
+		B3BBC14A301A1C200017E650 /* manifest-firefox.json in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC142301A1C200017E650 /* manifest-firefox.json */; };
+		B3BBC14B301A1C200017E650 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC143301A1C200017E650 /* LICENSE */; };
+		B3BBC14C301A1C200017E650 /* images in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC144301A1C200017E650 /* images */; };
+		B3BBC14D301A1C200017E650 /* Makefile in Sources */ = {isa = PBXBuildFile; fileRef = B3BBC145301A1C200017E650 /* Makefile */; };
+		B3BBC14E301A1C200017E650 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC146301A1C200017E650 /* README.md */; };
+		B3BBC14F301A1C200017E650 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC147301A1C200017E650 /* icons */; };
+		B3BBC150301A1C200017E650 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC148301A1C200017E650 /* manifest.json */; };
+		B3BBC151301A1C200017E650 /* src in Resources */ = {isa = PBXBuildFile; fileRef = B3BBC149301A1C200017E650 /* src */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B3BBC132301A1C200017E650 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B3BBC10D301A1C1F0017E650 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B3BBC12F301A1C200017E650;
+			remoteInfo = "Leetcode Difficulty Rating Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B3BBC13D301A1C200017E650 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B3BBC131301A1C200017E650 /* Leetcode Difficulty Rating Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B3BBC115301A1C1F0017E650 /* Leetcode Difficulty Rating.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Leetcode Difficulty Rating.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3BBC118301A1C1F0017E650 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B3BBC11C301A1C1F0017E650 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		B3BBC11E301A1C1F0017E650 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		B3BBC120301A1C1F0017E650 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		B3BBC122301A1C1F0017E650 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		B3BBC124301A1C1F0017E650 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		B3BBC127301A1C1F0017E650 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		B3BBC129301A1C1F0017E650 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B3BBC12B301A1C1F0017E650 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B3BBC130301A1C200017E650 /* Leetcode Difficulty Rating Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Leetcode Difficulty Rating Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3BBC135301A1C200017E650 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		B3BBC137301A1C200017E650 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B3BBC142301A1C200017E650 /* manifest-firefox.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "manifest-firefox.json"; path = "../../../leetcode-difficulty-rating-extension/manifest-firefox.json"; sourceTree = "<group>"; };
+		B3BBC143301A1C200017E650 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = "../../../leetcode-difficulty-rating-extension/LICENSE"; sourceTree = "<group>"; };
+		B3BBC144301A1C200017E650 /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = "../../../leetcode-difficulty-rating-extension/images"; sourceTree = "<group>"; };
+		B3BBC145301A1C200017E650 /* Makefile */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.make; name = Makefile; path = "../../../leetcode-difficulty-rating-extension/Makefile"; sourceTree = "<group>"; };
+		B3BBC146301A1C200017E650 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = "../../../leetcode-difficulty-rating-extension/README.md"; sourceTree = "<group>"; };
+		B3BBC147301A1C200017E650 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = "../../../leetcode-difficulty-rating-extension/icons"; sourceTree = "<group>"; };
+		B3BBC148301A1C200017E650 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = "../../../leetcode-difficulty-rating-extension/manifest.json"; sourceTree = "<group>"; };
+		B3BBC149301A1C200017E650 /* src */ = {isa = PBXFileReference; lastKnownFileType = folder; name = src; path = "../../../leetcode-difficulty-rating-extension/src"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B3BBC112301A1C1F0017E650 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3BBC12D301A1C200017E650 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B3BBC10C301A1C1F0017E650 = {
+			isa = PBXGroup;
+			children = (
+				B3BBC117301A1C1F0017E650 /* Leetcode Difficulty Rating */,
+				B3BBC134301A1C200017E650 /* Leetcode Difficulty Rating Extension */,
+				B3BBC116301A1C1F0017E650 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B3BBC116301A1C1F0017E650 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B3BBC115301A1C1F0017E650 /* Leetcode Difficulty Rating.app */,
+				B3BBC130301A1C200017E650 /* Leetcode Difficulty Rating Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B3BBC117301A1C1F0017E650 /* Leetcode Difficulty Rating */ = {
+			isa = PBXGroup;
+			children = (
+				B3BBC118301A1C1F0017E650 /* AppDelegate.swift */,
+				B3BBC124301A1C1F0017E650 /* ViewController.swift */,
+				B3BBC126301A1C1F0017E650 /* Main.storyboard */,
+				B3BBC129301A1C1F0017E650 /* Assets.xcassets */,
+				B3BBC12B301A1C1F0017E650 /* Info.plist */,
+				B3BBC11A301A1C1F0017E650 /* Resources */,
+			);
+			path = "Leetcode Difficulty Rating";
+			sourceTree = "<group>";
+		};
+		B3BBC11A301A1C1F0017E650 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B3BBC11B301A1C1F0017E650 /* Main.html */,
+				B3BBC11E301A1C1F0017E650 /* Icon.png */,
+				B3BBC120301A1C1F0017E650 /* Style.css */,
+				B3BBC122301A1C1F0017E650 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B3BBC134301A1C200017E650 /* Leetcode Difficulty Rating Extension */ = {
+			isa = PBXGroup;
+			children = (
+				B3BBC141301A1C200017E650 /* Resources */,
+				B3BBC135301A1C200017E650 /* SafariWebExtensionHandler.swift */,
+				B3BBC137301A1C200017E650 /* Info.plist */,
+			);
+			path = "Leetcode Difficulty Rating Extension";
+			sourceTree = "<group>";
+		};
+		B3BBC141301A1C200017E650 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B3BBC142301A1C200017E650 /* manifest-firefox.json */,
+				B3BBC143301A1C200017E650 /* LICENSE */,
+				B3BBC144301A1C200017E650 /* images */,
+				B3BBC145301A1C200017E650 /* Makefile */,
+				B3BBC146301A1C200017E650 /* README.md */,
+				B3BBC147301A1C200017E650 /* icons */,
+				B3BBC148301A1C200017E650 /* manifest.json */,
+				B3BBC149301A1C200017E650 /* src */,
+			);
+			name = Resources;
+			path = "Leetcode Difficulty Rating Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B3BBC114301A1C1F0017E650 /* Leetcode Difficulty Rating */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3BBC13E301A1C200017E650 /* Build configuration list for PBXNativeTarget "Leetcode Difficulty Rating" */;
+			buildPhases = (
+				B3BBC111301A1C1F0017E650 /* Sources */,
+				B3BBC112301A1C1F0017E650 /* Frameworks */,
+				B3BBC113301A1C1F0017E650 /* Resources */,
+				B3BBC13D301A1C200017E650 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B3BBC133301A1C200017E650 /* PBXTargetDependency */,
+			);
+			name = "Leetcode Difficulty Rating";
+			packageProductDependencies = (
+			);
+			productName = "Leetcode Difficulty Rating";
+			productReference = B3BBC115301A1C1F0017E650 /* Leetcode Difficulty Rating.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B3BBC12F301A1C200017E650 /* Leetcode Difficulty Rating Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3BBC13A301A1C200017E650 /* Build configuration list for PBXNativeTarget "Leetcode Difficulty Rating Extension" */;
+			buildPhases = (
+				B3BBC12C301A1C200017E650 /* Sources */,
+				B3BBC12D301A1C200017E650 /* Frameworks */,
+				B3BBC12E301A1C200017E650 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Leetcode Difficulty Rating Extension";
+			packageProductDependencies = (
+			);
+			productName = "Leetcode Difficulty Rating Extension";
+			productReference = B3BBC130301A1C200017E650 /* Leetcode Difficulty Rating Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B3BBC10D301A1C1F0017E650 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					B3BBC114301A1C1F0017E650 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					B3BBC12F301A1C200017E650 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = B3BBC110301A1C1F0017E650 /* Build configuration list for PBXProject "Leetcode Difficulty Rating" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B3BBC10C301A1C1F0017E650;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B3BBC116301A1C1F0017E650 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B3BBC114301A1C1F0017E650 /* Leetcode Difficulty Rating */,
+				B3BBC12F301A1C200017E650 /* Leetcode Difficulty Rating Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B3BBC113301A1C1F0017E650 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3BBC11F301A1C1F0017E650 /* Icon.png in Resources */,
+				B3BBC128301A1C1F0017E650 /* Main.storyboard in Resources */,
+				B3BBC123301A1C1F0017E650 /* Script.js in Resources */,
+				B3BBC11D301A1C1F0017E650 /* Main.html in Resources */,
+				B3BBC12A301A1C1F0017E650 /* Assets.xcassets in Resources */,
+				B3BBC121301A1C1F0017E650 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3BBC12E301A1C200017E650 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3BBC14C301A1C200017E650 /* images in Resources */,
+				B3BBC14B301A1C200017E650 /* LICENSE in Resources */,
+				B3BBC14E301A1C200017E650 /* README.md in Resources */,
+				B3BBC14F301A1C200017E650 /* icons in Resources */,
+				B3BBC150301A1C200017E650 /* manifest.json in Resources */,
+				B3BBC151301A1C200017E650 /* src in Resources */,
+				B3BBC14A301A1C200017E650 /* manifest-firefox.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B3BBC111301A1C1F0017E650 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3BBC125301A1C1F0017E650 /* ViewController.swift in Sources */,
+				B3BBC119301A1C1F0017E650 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3BBC12C301A1C200017E650 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3BBC14D301A1C200017E650 /* Makefile in Sources */,
+				B3BBC136301A1C200017E650 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B3BBC133301A1C200017E650 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B3BBC12F301A1C200017E650 /* Leetcode Difficulty Rating Extension */;
+			targetProxy = B3BBC132301A1C200017E650 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		B3BBC11B301A1C1F0017E650 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B3BBC11C301A1C1F0017E650 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		B3BBC126301A1C1F0017E650 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B3BBC127301A1C1F0017E650 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		B3BBC138301A1C200017E650 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B3BBC139301A1C200017E650 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B3BBC13B301A1C200017E650 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6U59LW93JD;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Leetcode Difficulty Rating Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Leetcode Difficulty Rating Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Leetcode-Difficulty-Rating.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B3BBC13C301A1C200017E650 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6U59LW93JD;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Leetcode Difficulty Rating Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Leetcode Difficulty Rating Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Leetcode-Difficulty-Rating.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B3BBC13F301A1C200017E650 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6U59LW93JD;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Leetcode Difficulty Rating/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Leetcode Difficulty Rating";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Leetcode-Difficulty-Rating";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B3BBC140301A1C200017E650 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6U59LW93JD;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Leetcode Difficulty Rating/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Leetcode Difficulty Rating";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Leetcode-Difficulty-Rating";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B3BBC110301A1C1F0017E650 /* Build configuration list for PBXProject "Leetcode Difficulty Rating" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3BBC138301A1C200017E650 /* Debug */,
+				B3BBC139301A1C200017E650 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B3BBC13A301A1C200017E650 /* Build configuration list for PBXNativeTarget "Leetcode Difficulty Rating Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3BBC13B301A1C200017E650 /* Debug */,
+				B3BBC13C301A1C200017E650 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B3BBC13E301A1C200017E650 /* Build configuration list for PBXNativeTarget "Leetcode Difficulty Rating" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3BBC13F301A1C200017E650 /* Debug */,
+				B3BBC140301A1C200017E650 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B3BBC10D301A1C1F0017E650 /* Project object */;
+}
