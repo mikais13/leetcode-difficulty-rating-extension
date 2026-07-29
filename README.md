@@ -1,5 +1,12 @@
 # leetcode-difficulty-rating-extension
 
+> [!NOTE]
+> This repo is a custom fork of [boenshao/leetcode-difficulty-rating-extension](https://github.com/boenshao/leetcode-difficulty-rating-extension).
+> I have since migrated the extension to safari for local use under `safari_build/**`.
+> The underlying logic and code is entirely attributed to [boenshao](https://github.com/boenshao).
+
+<br />
+
 [![chrome web store](https://developer.chrome.com/static/docs/webstore/branding/image/UV4C4ybeBTsZt43U4xis.png)](https://chrome.google.com/webstore/detail/leetcode-difficulty-ratin/hedijgjklbddpidomdhhngflipnibhca)
 [![firefox add-on](https://extensionworkshop.com/assets/img/documentation/publish/get-the-addon-178x60px.dad84b42.png)](https://addons.mozilla.org/en-US/firefox/addon/leetcode-difficulty-rating/)
 
@@ -29,6 +36,13 @@ Problems in 1st-62nd weekly contests and problems that did not come from contest
 3. Enable `Developer mode` on the top-right
 4. Click `Load unpacked` on the top-left
 5. Select the cloned repository
+
+### Safari
+
+1. Clone this repository
+2. Open `safari-build/Leetcode Difficulty Rating/Leetcode Difficulty Rating.xcodeproj` in Xcode
+3. Build and run the app once to register the extension
+4. Open Safari settings, go to the `Extensions` tab, and enable `Leetcode Difficulty Rating`
 
 ## Acknowledgement
 
