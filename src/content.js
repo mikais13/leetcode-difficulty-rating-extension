@@ -79,6 +79,12 @@ const update = async () => {
   );
   replace(ratings, title, difficulty, showNA);
 
+  // leetcode.com/problems/*/ (late-2026 layout: title is an <a> inside the
+  // <h1>, difficulty is a pill with a text-difficulty-* class)
+  title = document.querySelector('h1 a[href^="/problems/"]');
+  difficulty = document.querySelector('[class*="text-difficulty-"]');
+  replace(ratings, title, difficulty, showNA);
+
   // old leetcode.com/problems/*/
   title = document.querySelector('div[data-cy="question-title"]');
   difficulty = document.querySelector(
